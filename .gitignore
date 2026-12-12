@@ -1,0 +1,19 @@
+# User secrets and local config (NEVER commit)
+config.json
+history.json
+.env
+.env.*
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Build & generated binaries
+*.exe
+assets/app_icon.ico
+dist/
+build/
+.venv/
+venv/
